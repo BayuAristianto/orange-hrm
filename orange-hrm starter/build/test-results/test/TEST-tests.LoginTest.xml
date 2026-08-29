@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests.LoginTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-08-29T12:13:14.921Z" hostname="BAYU" time="11.434">
+  <properties/>
+  <testcase name="invalidLoginTest" classname="tests.LoginTest" time="2.87"/>
+  <testcase name="validLoginTest" classname="tests.LoginTest" time="2.017"/>
+  <system-out><![CDATA[19:13:15 INFO  listeners.TestListener - Test Started: invalidLoginTest
+19:13:17 INFO  listeners.TestListener - Test Passed: invalidLoginTest
+19:13:24 INFO  listeners.TestListener - Test Started: validLoginTest
+19:13:26 INFO  listeners.TestListener - Test Passed: validLoginTest
+]]></system-out>
+  <system-err><![CDATA[Aug 29, 2026 7:13:07 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 152
+Aug 29, 2026 7:13:07 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 152.0.7977.64. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Aug 29, 2026 7:13:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 152
+Aug 29, 2026 7:13:19 PM org.openqa.selenium.chromium.ChromiumDriver lambda$new$4
+WARNING: Unable to find version of CDP to use for 152.0.7977.64. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.35.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>

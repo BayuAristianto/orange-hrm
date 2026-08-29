@@ -1,0 +1,5 @@
+2026-08-29 19:13:15 INFO  listeners.TestListener - Test Started: invalidLoginTest
+2026-08-29 19:13:17 INFO  listeners.TestListener - Test Passed: invalidLoginTest
+2026-08-29 19:13:24 INFO  listeners.TestListener - Test Started: validLoginTest
+2026-08-29 19:13:26 INFO  listeners.TestListener - Test Passed: validLoginTest
+2026-08-29 19:13:26 INFO  listeners.TestListener - === ALL SUITE EXECUTION DONE: Gradle test ===
